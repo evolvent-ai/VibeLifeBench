@@ -2,6 +2,8 @@
 
 # Vibelifebench
 
+**[Homepage](https://vibebench.github.io/VibeLifeBench_homepage/)** &middot; **[Paper](https://arxiv.org/abs/2608.10875)**
+
 [![Tasks](https://img.shields.io/badge/tasks-200-blue)](#tasks)
 [![Open tasks](https://img.shields.io/badge/open_tasks-100-06b6d4)](#tasks)
 [![Harbor format](https://img.shields.io/badge/harbor_format-100-10b981)](#harbor-format-subset)
@@ -403,11 +405,14 @@ The mock services under `servers/` carry their own MIT license files (19 of 22;
 ## Citation
 
 ```bibtex
-@misc{vibelifebench_2026,
-  title        = {Vibelifebench: A 20-Task Long-Horizon Agent Evaluation Set},
-  year         = {2026},
-  note         = {Long-horizon agent tasks with task-local synthetic environments,
-                  22 mock services, and the Terrarium capability layer}
+@misc{vibelifebench2026,
+  title         = {{VibeLifeBench}: Can Your Life Agent Be Proactive and Persistent in a Living World?},
+  author        = {{Xiaohongshu Dots Studio} and {Evolvent AI}},
+  year          = {2026},
+  eprint        = {2608.10875},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2608.10875}
 }
 ```
 
